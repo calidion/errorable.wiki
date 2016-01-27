@@ -1,3 +1,3 @@
-[http errors](!https://github.com/Errorable/http)
+[http errors](https://github.com/Errorable/http)
 
-[common errors](!https://github.com/Errorable/common)
+[common errors](https://github.com/Errorable/common)
